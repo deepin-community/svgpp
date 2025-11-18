@@ -1,0 +1,3 @@
+10_fix_cmake.patch
+0002-Disable-two-more-failing-test.-Closes-973130.patch
+20_Increase_cmake_version.patch

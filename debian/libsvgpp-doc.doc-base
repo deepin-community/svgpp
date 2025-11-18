@@ -1,0 +1,11 @@
+Document: svgpp-doc
+Title: svgpp - Framework with parsers for various SVG syntaxes and adapters
+Author: Oleg Maximenko 
+Abstract: The library can be thought of as a framework, containing parsers for
+ various SVG syntaxes, adapters that simplify handling of parsed data and a
+ lot of other utilities and helpers for the most common tasks.
+Section: Programming/C++
+
+Format: HTML
+Index: /usr/share/doc/libsvgpp-dev/html/index.html
+Files: /usr/share/doc/libsvgpp-dev/html/*.html

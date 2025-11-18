@@ -1,0 +1,45 @@
+Description: Increase minimal cmake version
+Author: Anton Gladky <gladk@debian.org>
+Bug-Debian: https://bugs.debian.org/1113552
+Last-Update: 2025-10-11
+
+--- svgpp-1.3.1+dfsg1.orig/doc/sphinx/CMakeLists.txt
++++ svgpp-1.3.1+dfsg1/doc/sphinx/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required (VERSION 2.6)
++cmake_minimum_required (VERSION 3.10)
+ 
+ project(Documentation)
+ 
+--- svgpp-1.3.1+dfsg1.orig/src/CMakeLists.txt
++++ svgpp-1.3.1+dfsg1/src/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required (VERSION 2.8)
++cmake_minimum_required (VERSION 3.10)
+ 
+ project(svgpp)
+ 
+--- svgpp-1.3.1+dfsg1.orig/src/demo/render/CMakeLists.txt
++++ svgpp-1.3.1+dfsg1/src/demo/render/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required (VERSION 2.6)
++cmake_minimum_required (VERSION 3.10)
+ 
+ project(svgpp_agg_render)
+ 
+--- svgpp-1.3.1+dfsg1.orig/src/samples/CMakeLists.txt
++++ svgpp-1.3.1+dfsg1/src/samples/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required (VERSION 2.8)
++cmake_minimum_required (VERSION 3.10)
+ 
+ project(svgpp_samples)
+ 
+--- svgpp-1.3.1+dfsg1.orig/src/test/CMakeLists.txt
++++ svgpp-1.3.1+dfsg1/src/test/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required (VERSION 2.8)
++cmake_minimum_required (VERSION 3.10)
+ 
+ project(svgpp_test)
+ 
