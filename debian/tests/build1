@@ -1,0 +1,19 @@
+#!/bin/sh
+# autopkgtest check: Build and run a program against svgpp
+# (C) 2017 Anton Gladky
+# Author: Anton Gladky <gladk@debian.org>
+
+set -e
+
+WORKDIR=$(mktemp -d)
+SRC=sample01a.cpp
+echo $WORKDIR
+trap "rm -rf $WORKDIR" 0 INT QUIT ABRT PIPE TERM
+cp -r src/samples/$SRC $WORKDIR/
+cd $WORKDIR
+
+g++ -g1 $SRC
+echo "build: OK"
+[ -x a.out ]
+ls -l
+echo "run: OK"
